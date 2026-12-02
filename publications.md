@@ -643,6 +643,14 @@ permalink: /publications/
 
     <ol class="patent-list">
       <li class="patent-item">
+        <div class="patent-title">Method and Apparatus for Few-shot Object Detection (2026)</div>
+        <div class="patent-meta">KR-Application, No.10-2026-0248173</div>
+      </li>
+      <li class="patent-item">
+        <div class="patent-title">Method and Apparatus for Domain Generalized Semantic Segmentation Based on Boundary Discrepancy (2026)</div>
+        <div class="patent-meta">KR-Application, No.10-2026-0060608</div>
+      </li>
+      <li class="patent-item">
         <div class="patent-title">Method and Apparatus for Generating 3D Scene Graphs (2025)</div>
         <div class="patent-meta">KR-Application, No.10-2025-0188361</div>
       </li>
