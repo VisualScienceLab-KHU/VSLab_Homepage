@@ -643,7 +643,7 @@ permalink: /publications/
 
     <ol class="patent-list">
       <li class="patent-item">
-        <div class="patent-title">Method and Apparatus for Few-shot Object Detection (2026)</div>
+        <div class="patent-title">Method and Apparatus for Few-Shot Object Detection (2026)</div>
         <div class="patent-meta">KR-Application, No.10-2026-0248173</div>
       </li>
       <li class="patent-item">
