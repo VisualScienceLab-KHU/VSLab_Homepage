@@ -1398,3 +1398,12 @@ html{ scrollbar-gutter: stable; }
     overflow: visible !important;
   }
 }
+
+.news-text a.project-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-text a.project-link:hover {
+  text-decoration: underline;
+}

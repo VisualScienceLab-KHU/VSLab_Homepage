@@ -240,6 +240,24 @@ permalink: /
         <div class="news-thumb" aria-hidden="true">News</div>
         <div class="news-body">
           <div class="news-date">November 2026</div>
+          <div class="news-text">
+            Our collaborative research with NAVER on 
+            <a href="https://visualsciencelab-khu.github.io/LSBG_project/"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer">detecting AI-edited images without the original images</a>
+            was featured in the news!
+            <a href="https://www.navercorp.com/media/pressReleasesDetail?seq=10034998"
+              target="_blank"
+              rel="noopener noreferrer">Link</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item">
+        <div class="news-thumb" aria-hidden="true">News</div>
+        <div class="news-body">
+          <div class="news-date">November 2026</div>
           <div class="news-text"> 
             Seungjae Kim and Suyeon Kim were featured in Kyung Hee University News for their outstanding research achievements and NRF research grants.
             <a href="https://news.khu.ac.kr/news_kor/user/webzine/gType.do?wcId=4299" target="_blank" rel="noopener noreferrer">Link</a>
