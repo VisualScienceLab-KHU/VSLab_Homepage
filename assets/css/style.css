@@ -1402,6 +1402,7 @@ html{ scrollbar-gutter: stable; }
 .news-text a.project-link {
   color: inherit;
   text-decoration: none;
+  font-weight: 500;
 }
 
 .news-text a.project-link:hover {

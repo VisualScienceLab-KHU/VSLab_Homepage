@@ -239,7 +239,7 @@ permalink: /
       <article class="news-item">
         <div class="news-thumb" aria-hidden="true">News</div>
         <div class="news-body">
-          <div class="news-date">November 2026</div>
+          <div class="news-date">December 2026</div>
           <div class="news-text">
             Our collaborative research with NAVER on 
             <a href="https://visualsciencelab-khu.github.io/LSBG_project/"
