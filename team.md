@@ -558,6 +558,7 @@ permalink: /team/
 
           <div class="profile-role"></div>
           <div class="profile-email">rlaxo0511 (at) khu.ac.kr</div>
+          <div class="profile-current"><strong>Current:</strong> HL Klemove</div>
         </div>
       </article>
     </div>
